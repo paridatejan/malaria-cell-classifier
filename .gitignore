@@ -1,0 +1,6 @@
+work/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+*.zip
+cell_images/
